@@ -1,16 +1,26 @@
-# projects_flutter
+# 📜 Quote Generator App
 
-A new Flutter project.
+A simple and elegant Flutter app that fetches inspirational, motivational, and themed quotes from the **[zenquotes.io](https://zenquotes.io/api/random)** API.  
+Users can get a completely random quote with the press of a button.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
+- 🎯 Get random quotes instantly    
+- 🖌️ Clean and modern UI  
+- ⚡ Caches quotes locally for faster performance  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📸 Screenshot
+![Quote Generator Screenshot](https://github.com/Muhammad-Umair-Gujjar/quote_generator_app/blob/master/screenshot.mp4)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+*(Click the image to view the app in action — it’s actually a video)*
+
+---
+
+## 🚀 Getting Started
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/Muhammad-Umair-Gujjar/quote_generator_app.git
